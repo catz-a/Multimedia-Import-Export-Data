@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated output
+output.csv
+thumbnails/
+
+# Input data files (keep out of source control)
+*.txt
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
